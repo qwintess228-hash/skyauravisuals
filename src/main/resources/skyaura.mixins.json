@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.example.skyaura.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "SkyRenderingMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

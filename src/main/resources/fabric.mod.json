@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "skyaura",
+  "version": "${version}",
+  "name": "Sky Aura",
+  "description": "Настраиваемый цвет неба и красивые частицы при убийстве.",
+  "authors": [
+    "You"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.skyaura.SkyAura"
+    ],
+    "client": [
+      "com.example.skyaura.SkyAuraClient"
+    ],
+    "modmenu": [
+      "com.example.skyaura.SkyAuraModMenu"
+    ]
+  },
+  "mixins": [
+    "skyaura.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}
